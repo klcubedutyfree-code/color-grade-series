@@ -35,7 +35,7 @@ HSL의 L은 sRGB 값에서 가장 큰 채널과 가장 작은 채널의 평균�
 
 HSL에서 명도 50%, 채도 100%인 원색을 색상각마다 골라 USWDS 등급으로 바꿔 보면, 같은 「50%」가 등급 2에서 71까지 흩어집니다.
 
-![HSL 명도 50%인 원색이 USWDS 등급 2에서 71까지 흩어진다](https://klcubedutyfree-code.github.io/color-grade-series/images/hsl-l50-grades.png)
+![HSL 명도 50%인 원색이 USWDS 등급 2에서 71까지 흩어진다](https://raw.githubusercontent.com/klcubedutyfree-code/color-grade-series/main/docs/images/hsl-l50-grades.png)
 
 *hsl(색상각, 100%, 50%)를 sRGB로 바꿔 WCAG 상대 휘도와 USWDS 등급(100 × log₂₁(1.05 ÷ (Y + 0.05)))으로 계산 · 15° 간격*
 
@@ -69,7 +69,7 @@ HSL로 만든 단계는 매직넘버를 저절로 지키지 않습니다. KRDS �
 
 ## 맺으며
 
-KRDS와 USWDS는 같은 눈금을 쓰지만, USWDS는 눈금을 휘도에 묶었고 KRDS는 HSL로 만든 뒤 대비에 맞춰 고쳤습니다. 눈금을 휘도에 묶으면 보정이 사라집니다. 그 정의로 팔레트 도구를 실제로 만드는 일은 다음 글에서 다룹니다. 숫자 뒤의 수학은 [색 단계 숫자는 왜 검정 쪽에서 가팔라질까](https://klcubedutyfree-code.github.io/color-grade-series/02-grade-curve.html)에 있습니다.
+KRDS와 USWDS는 같은 눈금을 쓰지만, USWDS는 눈금을 휘도에 묶었고 KRDS는 HSL로 만든 뒤 대비에 맞춰 고쳤습니다. 눈금을 휘도에 묶으면 보정이 사라집니다. 그 정의로 팔레트 도구를 실제로 만드는 일은 다음 글에서 다룹니다. 숫자 뒤의 수학은 「색 단계 숫자는 왜 검정 쪽에서 가팔라질까」에 있습니다.
 
 ## 주석
 

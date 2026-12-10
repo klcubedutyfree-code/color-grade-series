@@ -48,7 +48,7 @@ USWDS의 출발점은 2013년 10월 HealthCare.gov의 개설 실패입니다. �
 
 ## 연대표
 
-![법이 대비를 요구한 뒤 1년 3개월 만에 USWDS는 색을 숫자로 바꿨다](https://klcubedutyfree-code.github.io/color-grade-series/images/timeline.png)
+![법이 대비를 요구한 뒤 1년 3개월 만에 USWDS는 색을 숫자로 바꿨다](https://raw.githubusercontent.com/klcubedutyfree-code/color-grade-series/main/docs/images/timeline.png)
 
 *아래 주석의 발표일 기준 · USWDS 1.0은 2017년 2월(정확한 날짜는 표시하지 않음)*
 
@@ -56,7 +56,7 @@ USWDS의 출발점은 2013년 10월 HealthCare.gov의 개설 실패입니다. �
 
 ## 맺으며
 
-USWDS의 색 등급은 미적 취향이 아니라 행정의 필요에서 나왔습니다. 제각각인 사이트를 하나로 묶고, 법이 정한 대비를 누구나 계산 없이 지키게 하려는 것이었습니다. 그 숫자가 왜 흰색 쪽에서는 느리고 검정 쪽에서는 가파르게 커지는지는 다음 글 [색 단계 숫자는 왜 검정 쪽에서 가팔라질까](https://klcubedutyfree-code.github.io/color-grade-series/02-grade-curve.html)에서 다룹니다.
+USWDS의 색 등급은 미적 취향이 아니라 행정의 필요에서 나왔습니다. 제각각인 사이트를 하나로 묶고, 법이 정한 대비를 누구나 계산 없이 지키게 하려는 것이었습니다. 그 숫자가 왜 흰색 쪽에서는 느리고 검정 쪽에서는 가파르게 커지는지는 다음 글 「색 단계 숫자는 왜 검정 쪽에서 가팔라질까」에서 다룹니다.
 
 ## 주석
 

@@ -6,7 +6,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "docs"
 VELOG = ROOT / "velog"
-BASE_URL = "https://klcubedutyfree-code.github.io/color-grade-series/"
+IMAGE_URL = "https://raw.githubusercontent.com/klcubedutyfree-code/color-grade-series/main/docs/"
 SERIES_TITLE = "색 단계 숫자 읽기"
 
 ARTICLES = [
@@ -143,8 +143,8 @@ def build():
         (SITE / f"{name}.html").write_text(PAGE.format(title=html.escape(titles[name]), series=SERIES_TITLE, body=body, footer=footer), encoding="utf-8")
 
         velog = re.sub(r"^# .*\n+", "", markdown, count=1)
-        velog = re.sub(r"\]\((images/[^)]+)\)", lambda match: f"]({BASE_URL}{match.group(1)})", velog)
-        velog = re.sub(r"\]\((\d\d-[a-z-]+\.html)\)", lambda match: f"]({BASE_URL}{match.group(1)})", velog)
+        velog = re.sub(r"\]\((images/[^)]+)\)", lambda match: f"]({IMAGE_URL}{match.group(1)})", velog)
+        velog = re.sub(r"\[([^\]]+)\]\(\d\d-[a-z-]+\.html\)", r"「\1」", velog)
         (VELOG / f"{name}.md").write_text(velog, encoding="utf-8")
 
     items = "".join(
